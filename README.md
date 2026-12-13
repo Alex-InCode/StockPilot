@@ -1,31 +1,38 @@
-STOCKPILOT - OFFLINE INVENTORY APP
-==================================
+# StockPilot
 
-Included:
-- Original dark CustomTkinter desktop style, navigation and page layout
-- SQLite database created automatically
-- Add, edit, search and delete products
-- Sales with stock deduction and transaction-safe insufficient-stock checks
-- Restocking
-- Dashboard statistics and low-stock alerts
-- Sales history and stock movement records
+Inventory Management System for Small Shops - Built with Python + SQLite + CustomTkinter. Works 100% offline.
 
-INSTALLATION (Windows)
-1. Install Python 3.10 or newer.
-2. Extract this folder.
-3. Open Command Prompt in the StockPilot_Rebuild folder.
-4. Run:
-      python -m pip install -r requirements.txt
-5. Run:
-      python main.py
+## Screenshots
 
-DATABASE
-The database is created at database/stockpilot.db on first launch.
-Keep this file safe. It contains your business data.
-Make regular copies of database/stockpilot.db as backups.
+### Dashboard
+![Dashboard](dashboard.png)
 
-IMPORTANT
-This is a functional local prototype, not yet a production-certified business system.
-Before using it for real business records, test thoroughly and make backups.
-Deleting products with sales history is blocked to preserve records.
-Prices are stored as whole TZS amounts.
+### Inventory
+![Inventory](inventory.png)
+
+### Sales
+![Sales](sales.png)
+
+### Restock
+![Restock](restock.png)
+
+### Settings
+![Settings](settings.png)
+
+## Features
+- Track Stock - Add, edit and delete products
+- Low Stock Alerts - Know when to restock
+- Sales Tracking - Record sales and see daily profit
+- Restock Management - Add stock easily
+- Offline - No internet needed, data saved in SQLite
+- Dark / Light Mode
+
+## Tech Used
+- Python
+- SQLite3
+- CustomTkinter
+
+## How to Run
+```bash
+pip install -r requirements.txt
+python main.py
